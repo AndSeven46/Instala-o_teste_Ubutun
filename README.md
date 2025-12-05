@@ -1,4 +1,4 @@
-# Instala-o_teste_Ubutun_Gerenciamento_De_pacotes
+# Tutorial 1 - Instala-o_teste_Ubutun_Gerenciamento_De_pacotes
 Tutorial aula para instalção do sitema Linux no Window e criação de diretórios e instalação de ferramentes de testes para HDL.
 
 **Autor:** André Felipe
